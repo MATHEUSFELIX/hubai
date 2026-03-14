@@ -1,0 +1,29 @@
+{
+  "name": "huggingface/skills",
+  "description": "Official HuggingFace skills and tools for hubai",
+  "maintainer": "HuggingFace Community",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "hf-cli",
+      "dir": "hf-cli",
+      "description": "HuggingFace Hub CLI — browse, download, and upload models, datasets, and spaces",
+      "version": "1.0.0",
+      "tags": ["huggingface", "models", "datasets", "hub", "cli"]
+    },
+    {
+      "name": "hf-inference",
+      "dir": "hf-inference",
+      "description": "Run inference on HuggingFace models via the Inference API",
+      "version": "1.0.0",
+      "tags": ["huggingface", "inference", "nlp", "vision"]
+    },
+    {
+      "name": "hf-spaces",
+      "dir": "hf-spaces",
+      "description": "Manage and deploy HuggingFace Spaces",
+      "version": "1.0.0",
+      "tags": ["huggingface", "spaces", "gradio", "streamlit"]
+    }
+  ]
+}

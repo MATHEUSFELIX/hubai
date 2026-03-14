@@ -1,0 +1,51 @@
+{
+  "name": "hf-cli",
+  "version": "1.0.0",
+  "description": "HuggingFace Hub CLI — browse, download, and upload models, datasets, and spaces",
+  "author": "HuggingFace Community",
+  "license": "Apache-2.0",
+  "homepage": "https://huggingface.co",
+  "keywords": ["huggingface", "hub", "models", "datasets", "spaces"],
+  "requires": {
+    "hubai": ">=1.0.0"
+  },
+  "commands": [
+    {
+      "name": "hf login",
+      "description": "Authenticate with HuggingFace Hub using an API token"
+    },
+    {
+      "name": "hf whoami",
+      "description": "Display the currently logged-in HuggingFace user"
+    },
+    {
+      "name": "hf search",
+      "description": "Search for models, datasets, or spaces on the Hub"
+    },
+    {
+      "name": "hf model info",
+      "description": "Show detailed information about a specific model"
+    },
+    {
+      "name": "hf model download",
+      "description": "Download a model from HuggingFace Hub"
+    },
+    {
+      "name": "hf dataset info",
+      "description": "Show detailed information about a specific dataset"
+    },
+    {
+      "name": "hf dataset download",
+      "description": "Download a dataset from HuggingFace Hub"
+    },
+    {
+      "name": "hf space list",
+      "description": "List your HuggingFace Spaces"
+    },
+    {
+      "name": "hf cache",
+      "description": "Manage the local HuggingFace cache"
+    }
+  ],
+  "entrypoint": "index.js"
+}

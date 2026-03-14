@@ -1,0 +1,14 @@
+{
+  "name": "hf-spaces",
+  "version": "1.0.0",
+  "description": "Manage and deploy HuggingFace Spaces",
+  "author": "HuggingFace Community",
+  "license": "Apache-2.0",
+  "requires": { "hubai": ">=1.0.0" },
+  "commands": [
+    { "name": "hf space list", "description": "List your HuggingFace Spaces" },
+    { "name": "hf space info", "description": "Show info about a Space" },
+    { "name": "hf space create", "description": "Create a new Space" }
+  ],
+  "entrypoint": "index.js"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "hf-inference",
+  "version": "1.0.0",
+  "description": "Run inference on HuggingFace models via the Inference API",
+  "author": "HuggingFace Community",
+  "license": "Apache-2.0",
+  "requires": { "hubai": ">=1.0.0" },
+  "commands": [
+    { "name": "hf infer run", "description": "Run inference on a model" },
+    { "name": "hf infer list-tasks", "description": "List supported inference tasks" }
+  ],
+  "entrypoint": "index.js"
+}
